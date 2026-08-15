@@ -1,0 +1,7 @@
+services:
+  authorization-service:
+    container_name: authorization-service
+    build: ./
+    platform: linux/amd64
+    ports:
+      - "8080:8080"
