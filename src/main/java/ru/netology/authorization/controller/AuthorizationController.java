@@ -16,6 +16,11 @@ public class AuthorizationController {
         this.service = service;
     }
 
+    @GetMapping("/public")
+    public String getPublicPage() {
+        return "Public page";
+    }
+
     @GetMapping("/authorize")
     public List<Authorities> getAuthorities(@RequestParam("user") String user,
                                             @RequestParam("password") String password) {
